@@ -19,8 +19,109 @@
     <meta property="og:image" content="https://seqyc.github.io/imagenes/logos/logo.png">
     <meta property="og:type" content="website">
     <link rel="stylesheet" href="styles.css?v=20261207-2"> <!-- Al cambiar styles.css, cambia el número de v= para que los navegadores lo descarguen de nuevo -->
+    <!-- Estilos solo de esta página (Junta Directiva y comisiones).
+         Van aquí para no depender de otra versión de styles.css. -->
+    <style>
+        /* ---- Parámetros ---- */
+        .quienes-page {
+            --q-burdeos: #800020;
+            --q-azul: #002147;
+            --q-borde: #e2e2ea;
+        }
+        .quienes-page .bloque { margin-bottom: 1.8rem; }
+
+        /* ---- Junta Directiva: tarjetas de persona ---- */
+        .people-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr));
+            gap: 12px;
+            margin: 1rem 0;
+        }
+        .person-card {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 12px 14px;
+            background: #fff;
+            border: 1px solid var(--q-borde);
+            border-radius: 10px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+        }
+        .person-avatar {                    /* círculo con las iniciales */
+            flex: 0 0 44px;
+            height: 44px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--q-azul);
+            color: #fff;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+        }
+        .person-card.cargo .person-avatar { background: var(--q-burdeos); }
+        .person-role {
+            display: block;
+            color: var(--q-burdeos);
+            font-size: 0.78rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+        }
+        .person-card:not(.cargo) .person-role { color: var(--q-azul); }
+        .person-name {
+            display: block;
+            line-height: 1.3;
+        }
+
+        /* ---- Comisiones: una tarjeta por comisión ---- */
+        .commission-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));   /* auto-fit: las tarjetas llenan el ancho */
+            gap: 14px;
+            margin: 1rem 0;
+        }
+        .commission-card {
+            padding: 14px 18px 8px;
+            background: #fff;
+            border: 1px solid var(--q-borde);
+            border-top: 4px solid var(--q-azul);
+            border-radius: 10px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+            scroll-margin-top: 12px;
+        }
+        .commission-card h3 {
+            margin: 0 0 6px;
+            color: var(--q-burdeos);
+            font-size: 1.1rem;
+        }
+        .member-list { margin: 0; }
+        .member-list li {                   /* anula el estilo genérico "ul li" del sitio */
+            margin: 0;
+            padding: 7px 0 7px 16px;
+            background: none;
+            border-left: none;
+            border-radius: 0;
+            border-bottom: 1px solid #eee;
+            text-align: left;
+            position: relative;
+        }
+        .member-list li:last-child { border-bottom: none; }
+        .member-list li::before {
+            content: "";
+            position: absolute;
+            left: 2px;
+            top: 50%;
+            width: 6px;
+            height: 6px;
+            margin-top: -3px;
+            border-radius: 50%;
+            background: var(--q-burdeos);
+        }
+
+    </style>
 </head>
-<body>
+<body class="quienes-page">
     <div class="top-container">
         <div class="left-box">
             <a href="index.html"><img src="imagenes/logos/logo.png" alt="Logo SEQyC" class="logo"></a>
@@ -44,57 +145,87 @@
         </div>
     </div>
 
-	<nav class="subnav">
-		<a href="#JuntaDirectiva">Junta Directiva</a>
-		<a href="#SeccionJoven">Sección de Comunicación</a>
-		<a href="#GruposInvestigacion">Grupos de investigación</a>
-
-	</nav>
+    <!-- Submenú de la página -->
+    <nav class="subnav">
+        <a href="#JuntaDirectiva">Junta Directiva</a>
+        <a href="#Comisiones">Comisiones</a>
+        <a href="#GruposInvestigacion">Grupos de investigación</a>
+    </nav>
 
     <section><p></p></section>
 
-    <section id="JuntaDirectiva">
+    <!-- ============================================================
+         JUNTA DIRECTIVA: una tarjeta por persona.
+         class="person-card cargo" = cargos (círculo burdeos); sin "cargo" = vocales (azul).
+         person-avatar = iniciales (nombre + primer apellido), se escriben a mano.
+         ============================================================ -->
+    <section id="JuntaDirectiva" class="bloque">
         <h2>Junta Directiva</h2>
-        <ul>
-            <li><strong>Presidenta:</strong> Dra. Anna de Juan Capdevila</li>
-            <li><strong>Vicepresidente:</strong> Dr. José Manuel Amigo Rubio</li>
-            <li><strong>Secretaria:</strong> Dra. Miren Ostra Beldarrain</li>
-	    <li><strong>Tesorero:</strong> Dr. José Manuel Prats Montalbán</li>
-            <li><strong>Vocales:</strong>
-                <ul>
+        <div class="people-grid">
+            <div class="person-card cargo">
+                <span class="person-avatar" aria-hidden="true">AJ</span>
+                <div><span class="person-role">Presidenta</span><span class="person-name">Dra. Anna de Juan Capdevila</span></div>
+            </div>
+            <div class="person-card cargo">
+                <span class="person-avatar" aria-hidden="true">JA</span>
+                <div><span class="person-role">Vicepresidente</span><span class="person-name">Dr. José Manuel Amigo Rubio</span></div>
+            </div>
+            <div class="person-card cargo">
+                <span class="person-avatar" aria-hidden="true">MO</span>
+                <div><span class="person-role">Secretaria</span><span class="person-name">Dra. Miren Ostra Beldarrain</span></div>
+            </div>
+            <div class="person-card cargo">
+                <span class="person-avatar" aria-hidden="true">JP</span>
+                <div><span class="person-role">Tesorero</span><span class="person-name">Dr. José Manuel Prats Montalbán</span></div>
+            </div>
+            <div class="person-card">
+                <span class="person-avatar" aria-hidden="true">JA</span>
+                <div><span class="person-role">Vocal</span><span class="person-name">Dr. José Manuel Andrade Garda</span></div>
+            </div>
+            <div class="person-card">
+                <span class="person-avatar" aria-hidden="true">RB</span>
+                <div><span class="person-role">Vocal</span><span class="person-name">Dr. Ricard Boqué Martí</span></div>
+            </div>
+            <div class="person-card">
+                <span class="person-avatar" aria-hidden="true">LC</span>
+                <div><span class="person-role">Vocal</span><span class="person-name">Dr. Luis Cuadros Rodríguez</span></div>
+            </div>
+            <div class="person-card">
+                <span class="person-avatar" aria-hidden="true">IR</span>
+                <div><span class="person-role">Vocal</span><span class="person-name">Dra. Iziar Ruisánchez Capelastegui</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================
+         COMISIONES: una tarjeta por comisión, una línea <li> por persona.
+         Los id SeccionJoven / SeccionDocencia se mantienen por si hay enlaces antiguos.
+         ============================================================ -->
+    <section id="Comisiones" class="bloque">
+        <h2>Comisiones</h2>
+        <div class="commission-grid">
+            <div class="commission-card" id="SeccionJoven">
+                <h3>Comisión de Comunicación</h3>
+                <ul class="member-list">
+                    <li>Dr. Jokin Ezenarro Garate</li>
+                    <li>Dra. Giulia Gorla</li>
+                    <li>Dr. Rodrigo Rocha de Oliveira</li>
+                    <li>Dr. Daniel Schorn-García</li>
+                </ul>
+            </div>
+            <div class="commission-card" id="SeccionDocencia">
+                <h3>Comisión de Docencia</h3>
+                <ul class="member-list">
+                    <li>Dr. Daniel Schorn-García</li>
                     <li>Dr. José Manuel Andrade Garda</li>
                     <li>Dr. Ricard Boqué Martí</li>
-                    <li>Dr. Luis Cuadros Rodríguez</li>
-                    <li>Dra. Iziar Ruisánchez Capelastegui</li>
+                    <li>Dr. David Pérez Guaita</li>
+                    <li>Dr. Ángel Sánchez Illana</li>
                 </ul>
-            </li>
-        </ul>
+            </div>
+        </div>
     </section>
 
-    <section id="SeccionJoven">
-        <h2>Comisión de Comunicación</h2>
-        <ul>
-            <li> Dr. Jokin Ezenarro Garate</li>
-            <li> Dra. Giulia Gorla</li>
-            <li> Dr. Rodrigo Rocha de Oliveira</li>
-	        <li> Dr. Daniel Schorn-García</li>
-			
-        </ul>
-    </section>
-
-	<section id="SeccionDocencia">
-        <h2>Comisión de Docencia</h2>
-        <ul>
-            <li> Dr. Daniel Schorn-García</li>
-            <li> Dr. José Manuel Andrade Garda</li>
-            <li> Dr. Ricard Boqué Martí</li>
-	        <li> Dr. David Pérez Guaita</li>
-			<li> Dr. Ángel Sánchez Illana</li>
-			
-        </ul>
-    </section>
-
-	<section><p></p></section>
 <section id="GruposInvestigacion">
     <h2>Grupos de investigación</h2>
     <div class="form">
