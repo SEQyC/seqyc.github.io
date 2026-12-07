@@ -15,7 +15,7 @@
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	
 	<title>Sociedad Española de Quimiometría y Cualimetría (SEQyC)</title>
-	<link rel="stylesheet" href="styles.css?v=20261207"> <!-- Al cambiar styles.css, cambia el número de v= para que los navegadores lo descarguen de nuevo -->
+	<link rel="stylesheet" href="styles.css?v=20261207-2"> <!-- Al cambiar styles.css, cambia el número de v= para que los navegadores lo descarguen de nuevo -->
 </head>
 <body>
     <div class="top-container">
@@ -30,9 +30,9 @@
             <nav style="display: flex; justify-content: center; align-items: center; position: relative;">
                 <a href="index.html" class="active">Inicio</a>
                 <a href="eventos.html">Eventos</a>
-                <a href="empleo.html">Empleo</a>
                 <a href="quienes.html">Quiénes somos</a>
                 <a href="recursos.html">Recursos</a>
+                <a href="empleo.html">Empleo</a>
                 <a href="inscripcion.html">Inscripción y contacto</a>
                 <a href="workshop.html">JIQ 2028</a>
                 <a href="index.html"><img src="imagenes/iconos/spain.png" alt="Español" style="width: 20px; height: 20px;"></a>
@@ -71,27 +71,34 @@
     <div class="carousel-container">
       <div class="carousel" id="carousel">
         <!-- Un bloque carousel-slide por evento, en el orden en que deben aparecer.
-             style="background-color: ..." solo hace falta si el logo no va bien sobre blanco. -->
+             style="background-color: ..." solo hace falta si el logo no va bien sobre blanco.
+             data-fin="AAAA-MM-DD" = último día del evento: desde el día siguiente el logo deja
+             de mostrarse solo. El bloque y la imagen (imagenes/eventos/) se quedan guardados;
+             para volver a mostrarlo, cambiar o quitar data-fin. Sin data-fin se muestra siempre. -->
 
-        <!-- CCM 2027: fondo igual al del logo. Añadir <a href="..."> cuando haya web del congreso -->
-        <div class="carousel-slide" style="background-color: #F2EDE7;">
-          <img src="imagenes/eventos/logo-ccm27.png" alt="XIII Colloquium Chemometricum Mediterraneum - Bilbao, 28 junio - 2 julio 2027">
+        <!-- CCM 2027: fondo igual al del logo -->
+        <div class="carousel-slide" data-fin="2027-07-02" style="background-color: #F2EDE7;">
+          <a href="https://ccm2027.com/" target="_blank">
+            <img src="imagenes/eventos/logo-ccm27.png" alt="XIII Colloquium Chemometricum Mediterraneum - Bilbao, 28 junio - 2 julio 2027">
+          </a>
         </div>
 
         <!-- EuroAnalysis 2027: fondo azul porque parte del logo es blanco -->
-        <div class="carousel-slide" style="background-color: #002147;">
+        <div class="carousel-slide" data-fin="2027-09-09" style="background-color: #002147;">
           <a href="https://euroanalysis2027.hkd.hr/" target="_blank">
             <img src="imagenes/eventos/EuroAnalysis2027-logo.svg" alt="EuroAnalysis 2027 - Dubrovnik, 5-9 septiembre 2027" style="width: 90%;">
           </a>
         </div>
 
-        <div class="carousel-slide">
+        <!-- IASIM 2026: 14-17 junio 2026, Umeå (ya no se muestra) -->
+        <div class="carousel-slide" data-fin="2026-06-17">
           <a href="https://2026.iasim.net/" target="_blank">
             <img src="imagenes/eventos/IASIM26.png" alt="IASIM 2026">
           </a>
         </div>
 
-        <div class="carousel-slide">
+        <!-- CAC 2026: 29 junio - 3 julio 2026, Tarragona (ya no se muestra) -->
+        <div class="carousel-slide" data-fin="2026-07-03">
           <a href="https://congressos.urv.cat/cac-2026/" target="_blank">
             <img src="imagenes/eventos/CAC26.jpg" alt="CAC 2026">
           </a>
@@ -109,6 +116,13 @@
 
 	
 <script>
+  // Eventos terminados: se quitan del carrusel los bloques cuyo data-fin ya pasó.
+  // Siguen en este archivo y su imagen en imagenes/eventos/; solo dejan de mostrarse.
+  const hoy = new Date().toISOString().slice(0, 10);          // "AAAA-MM-DD"
+  document.querySelectorAll('.carousel-slide[data-fin]').forEach(slide => {
+    if (slide.dataset.fin < hoy) slide.remove();
+  });
+
   const carousel = document.getElementById('carousel');
   const slides = document.querySelectorAll('.carousel-slide');
   const dotsContainer = document.getElementById('carousel-dots');
@@ -132,11 +146,18 @@
     });
   }
 
-  updateCarousel();
-  setInterval(() => {
-    currentIndex = (currentIndex + 1) % slides.length;
+  if (slides.length === 0) {
+    // Ningún evento vigente: se oculta el recuadro del carrusel
+    document.querySelector('.carousel-container').style.display = 'none';
+  } else {
     updateCarousel();
-  }, 5000);
+    if (slides.length > 1) {
+      setInterval(() => {
+        currentIndex = (currentIndex + 1) % slides.length;
+        updateCarousel();
+      }, 5000);
+    }
+  }
 </script>
 	
     <section><p></p></section>

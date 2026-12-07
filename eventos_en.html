@@ -18,7 +18,7 @@
     <meta property="og:url" content="https://seqyc.github.io/">
     <meta property="og:image" content="https://seqyc.github.io/imagenes/logos/logo.png">
     <meta property="og:type" content="website">
-    <link rel="stylesheet" href="styles.css?v=20261207"> <!-- Al cambiar styles.css, cambia el número de v= para que los navegadores lo descarguen de nuevo -->
+    <link rel="stylesheet" href="styles.css?v=20261207-2"> <!-- Al cambiar styles.css, cambia el número de v= para que los navegadores lo descarguen de nuevo -->
 </head>
 <body>
     <div class="top-container">
@@ -33,9 +33,9 @@
             <nav style="display: flex; justify-content: center; align-items: center; position: relative;">
                 <a href="index_en.html">Home</a>
                 <a href="eventos_en.html" class="active">Events</a>
-                <a href="empleo_en.html">Jobs</a>
                 <a href="quienes_en.html">About us</a>
                 <a href="recursos_en.html">Resources</a>
+                <a href="empleo_en.html">Jobs</a>
                 <a href="inscripcion_en.html">Registration &amp; Contact</a>
                 <a href="workshop_en.html">JIQ 2028</a>
                 <a href="eventos.html"><img src="imagenes/iconos/spain.png" alt="Español" style="width: 20px; height: 20px;"></a>
@@ -48,7 +48,6 @@
     <nav class="subnav">
         <a href="#proximos">Upcoming events</a>
         <a href="#boletines">Newsletters</a>
-        <a href="#noticias">Past news</a>
         <a href="#pasados">Past events</a>
     </nav>
 
@@ -65,15 +64,42 @@
          ============================================================ -->
     <section id="proximos" class="bloque">
         <h2>Upcoming events</h2>
-        <ul>
-            <li><strong>28 Jun – 2 Jul 2027</strong> XIII Colloquium Chemometricum Mediterraneum (CCM 2027) - Bilbao</li>
-            <li><strong>5 – 9 Sep 2027</strong> EuroAnalysis 2027 - Dubrovnik (Croatia)
-                <a class="doc-link" href="https://euroanalysis2027.hkd.hr/" target="_blank">Conference website</a></li>
-            <li><strong>29 Nov – 3 Dec 2027</strong> 23rd International Conference on Near Infrared Spectroscopy (NIR2027) - Nagoya (Japan)
-                <a class="doc-link" href="https://jcnirs.org/NIR2027/" target="_blank">Conference website</a></li>
-            <li><strong>2028</strong> VIII Workshop of Young Researchers in Chemometrics (JIQ 2028) - Granada
-                <a class="doc-link" href="workshop_en.html">More information</a></li>
-        </ul>
+        <!-- One <article class="event-card"> per event, in chronological order.
+             event-day = days (or "To be confirmed"); event-year = year. -->
+        <div class="event-list">
+            <article class="event-card">
+                <div class="event-date"><span class="event-day">28 Jun – 2 Jul</span><span class="event-year">2027</span></div>
+                <div class="event-info">
+                    <h3>XIII Colloquium Chemometricum Mediterraneum (CCM 2027)</h3>
+                    <p class="event-place">Bilbao (Spain)</p>
+                    <a class="doc-link" href="https://ccm2027.com/" target="_blank">Conference website</a>
+                </div>
+            </article>
+            <article class="event-card">
+                <div class="event-date"><span class="event-day">5 – 9 Sep</span><span class="event-year">2027</span></div>
+                <div class="event-info">
+                    <h3>EuroAnalysis 2027</h3>
+                    <p class="event-place">Dubrovnik (Croatia)</p>
+                    <a class="doc-link" href="https://euroanalysis2027.hkd.hr/" target="_blank">Conference website</a>
+                </div>
+            </article>
+            <article class="event-card">
+                <div class="event-date"><span class="event-day">29 Nov – 3 Dec</span><span class="event-year">2027</span></div>
+                <div class="event-info">
+                    <h3>23rd International Conference on Near Infrared Spectroscopy (NIR2027)</h3>
+                    <p class="event-place">Nagoya (Japan)</p>
+                    <a class="doc-link" href="https://jcnirs.org/NIR2027/" target="_blank">Conference website</a>
+                </div>
+            </article>
+            <article class="event-card seqyc">
+                <div class="event-date"><span class="event-day">To be confirmed</span><span class="event-year">2028</span></div>
+                <div class="event-info">
+                    <h3>VIII Workshop of Young Researchers in Chemometrics (JIQ 2028) <span class="tag">SEQyC</span></h3>
+                    <p class="event-place">Granada (Spain)</p>
+                    <a class="doc-link" href="workshop_en.html">More information</a>
+                </div>
+            </article>
+        </div>
     </section>
 
     <!-- ============================================================
@@ -82,21 +108,42 @@
          ============================================================ -->
     <section id="boletines" class="bloque">
         <h2>Newsletters</h2>
-        <ul>
-            <li><strong>Newsletter IV</strong> · September 2026
-                <a class="doc-link" href="documentos/boletines/2026-09_boletin-IV.pdf" download="Boletín de la SEQyC (IV - septiembre 2026).pdf">Download PDF</a></li>
-            <li><strong>Newsletter III</strong> · February 2026
-                <a class="doc-link" href="documentos/boletines/2026-02_boletin-III.pdf" download="Boletín de la SEQyC (III - febrero 2026).pdf">Download PDF</a></li>
-            <li><strong>Newsletter II</strong> · November 2025
-                <a class="doc-link" href="documentos/boletines/2025-11_boletin-II.pdf" download="Boletín de la SEQyC (II - noviembre 2025).pdf">Download PDF</a></li>
-            <li><strong>Newsletter I</strong> · March 2025
-                <a class="doc-link" href="documentos/boletines/2025-03_boletin-I.pdf" download="Boletín de la SEQyC (I - marzo 2025).pdf">Download PDF</a></li>
-        </ul>
+        <!-- The whole card is the download link. The newest goes first and has
+             the class "nuevo" (remove it from the previous one when adding a newsletter). -->
+        <div class="newsletter-grid">
+            <a class="newsletter-card nuevo" href="documentos/boletines/2026-09_boletin-IV.pdf" download="Boletín de la SEQyC (IV - septiembre 2026).pdf">
+                <img class="newsletter-icon" src="imagenes/iconos/boletin.svg" alt="">
+                <span class="newsletter-num">Newsletter IV</span>
+                <span class="newsletter-date">September 2026</span>
+                <span class="newsletter-dl">Download PDF</span>
+            </a>
+            <a class="newsletter-card" href="documentos/boletines/2026-02_boletin-III.pdf" download="Boletín de la SEQyC (III - febrero 2026).pdf">
+                <img class="newsletter-icon" src="imagenes/iconos/boletin.svg" alt="">
+                <span class="newsletter-num">Newsletter III</span>
+                <span class="newsletter-date">February 2026</span>
+                <span class="newsletter-dl">Download PDF</span>
+            </a>
+            <a class="newsletter-card" href="documentos/boletines/2025-11_boletin-II.pdf" download="Boletín de la SEQyC (II - noviembre 2025).pdf">
+                <img class="newsletter-icon" src="imagenes/iconos/boletin.svg" alt="">
+                <span class="newsletter-num">Newsletter II</span>
+                <span class="newsletter-date">November 2025</span>
+                <span class="newsletter-dl">Download PDF</span>
+            </a>
+            <a class="newsletter-card" href="documentos/boletines/2025-03_boletin-I.pdf" download="Boletín de la SEQyC (I - marzo 2025).pdf">
+                <img class="newsletter-icon" src="imagenes/iconos/boletin.svg" alt="">
+                <span class="newsletter-num">Newsletter I</span>
+                <span class="newsletter-date">March 2025</span>
+                <span class="newsletter-dl">Download PDF</span>
+            </a>
+        </div>
     </section>
 
     <!-- ============================================================
          PAST NEWS (collapsible). Job offers are now in empleo_en.html
          ============================================================ -->
+    <!-- OCULTO POR EL MOMENTO. Para volver a mostrar esta sección: borrar estas tres
+         líneas y la última línea del bloque (FIN DE LA SECCIÓN OCULTA), y volver
+         a poner el enlace a #noticias en el submenú de arriba.
     <section id="noticias" class="bloque">
         <h2>Past news</h2>
         <ul>
@@ -130,6 +177,7 @@
             </li>
         </ul>
     </section>
+    FIN DE LA SECCIÓN OCULTA -->
 
     <!-- ============================================================
          PAST EVENTS (most recent first).

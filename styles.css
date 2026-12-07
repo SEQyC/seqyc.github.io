@@ -1131,3 +1131,172 @@ body.workshop-page {
     .workshop-page .evento p { text-align: left; }
 }
 /* ============ fin de los ajustes de diciembre 2026 ============ */
+
+/* =============================================================
+   Próximos eventos y boletines (eventos / eventos_en)
+   ============================================================= */
+
+/* ---- Tarjetas de próximos eventos ---- */
+.event-list {
+    --event-min: 420px;           /* ancho mínimo de cada tarjeta: 2 por fila en escritorio */
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, var(--event-min)), 1fr));
+    gap: 14px;
+    margin: 1rem 0 1.5rem;
+}
+.event-card {
+    display: flex;
+    align-items: stretch;
+    overflow: hidden;
+    background: #fff;
+    border: 1px solid var(--c-borde);
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.event-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.1);
+}
+.event-date {                     /* "hoja de calendario" a la izquierda */
+    flex: 0 0 112px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    padding: 12px 8px;
+    background: linear-gradient(180deg, var(--c-azul), var(--c-azul-medio));
+    color: #fff;
+    text-align: center;
+}
+.event-card.seqyc .event-date {   /* eventos de la propia SEQyC, en burdeos */
+    background: linear-gradient(180deg, var(--c-burdeos), #a00028);
+}
+.event-day {
+    font-size: 0.85rem;
+    font-weight: 600;
+    line-height: 1.2;
+}
+.event-year {
+    font-size: 1.6rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+.event-info {
+    flex: 1;
+    padding: 14px 18px;
+}
+.event-info h3 {
+    margin: 0 0 4px;
+    color: var(--c-burdeos);
+    font-size: 1.05rem;
+    line-height: 1.3;
+}
+.event-place {
+    margin: 0 0 10px;
+    color: #555;
+}
+.event-place::before {            /* marcador de lugar dibujado con CSS */
+    content: "";
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    margin-right: 7px;
+    border: 2px solid var(--c-burdeos);
+    border-radius: 50% 50% 50% 0;
+    transform: rotate(-45deg);
+    vertical-align: 1px;
+}
+.event-info .doc-link { margin-left: 0; }
+
+/* ---- Tarjetas de boletines (toda la tarjeta es el enlace) ---- */
+.newsletter-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+    gap: 14px;
+    max-width: 900px;
+    margin: 1rem 0 1.5rem;
+}
+.newsletter-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+    padding: 18px 12px 14px;
+    background: #fff;
+    border: 1px solid var(--c-borde);
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+    color: #333;
+    text-align: center;
+    text-decoration: none;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.newsletter-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+}
+.newsletter-card:focus-visible {
+    outline: 3px solid var(--c-azul-medio);
+    outline-offset: 2px;
+}
+.newsletter-icon {
+    width: 56px;
+    height: 56px;
+    margin-bottom: 6px;
+}
+.newsletter-num {
+    color: var(--c-burdeos);
+    font-weight: 700;
+    font-size: 1.05rem;
+}
+.newsletter-date {
+    color: #555;
+    font-size: 0.92rem;
+}
+.newsletter-dl {
+    margin-top: 8px;
+    padding: 2px 10px;
+    border: 1px solid var(--c-azul-medio);
+    border-radius: 999px;
+    color: var(--c-azul-medio);
+    font-size: 0.82rem;
+    font-weight: 600;
+}
+.newsletter-card:hover .newsletter-dl {
+    background: var(--c-azul-medio);
+    color: #fff;
+}
+.newsletter-card.nuevo {          /* el boletín más reciente */
+    border-top: 4px solid var(--c-burdeos);
+}
+.newsletter-card.nuevo::after {
+    content: "Nuevo";
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    padding: 1px 7px;
+    border-radius: 4px;
+    background: var(--c-burdeos);
+    color: #fff;
+    font-size: 0.7rem;
+    font-weight: 700;
+}
+html[lang="en"] .newsletter-card.nuevo::after { content: "New"; }
+
+/* En móvil las pastillas largas (p. ej. el Special Issue) pueden partirse en dos líneas */
+@media (max-width: 600px) {
+    .doc-link { white-space: normal; }
+}
+@media (max-width: 480px) {
+    .event-date { flex-basis: 88px; }
+    .event-year { font-size: 1.3rem; }
+    .event-info { padding: 12px 14px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .event-card, .newsletter-card { transition: none; }
+    .event-card:hover, .newsletter-card:hover { transform: none; }
+}
+/* ============ fin de próximos eventos y boletines ============ */
