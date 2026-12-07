@@ -15,173 +15,152 @@
     <!-- Open Graph Meta Tags -->
     <meta property="og:title" content="Sociedad Española de Quimiometría y Cualimetría">
     <meta property="og:description" content="Promoting chemometrics and quality metrics research in Spain.">
-    <meta property="og:url" content="https://seqyc.github.io/seqyc">
-    <meta property="og:image" content="https://seqyc.github.io/seqyc/logo.png">
+    <meta property="og:url" content="https://seqyc.github.io/">
+    <meta property="og:image" content="https://seqyc.github.io/imagenes/logos/logo.png">
     <meta property="og:type" content="website">
-    <link rel="stylesheet" href="styles.css"> <!-- Link to the external CSS file -->
+    <link rel="stylesheet" href="styles.css?v=20261207"> <!-- Al cambiar styles.css, cambia el número de v= para que los navegadores lo descarguen de nuevo -->
 </head>
 <body>
     <div class="top-container">
         <div class="left-box">
-            <img src="logo.png" alt="Logo" class="logo">
+            <a href="index.html"><img src="imagenes/logos/logo.png" alt="Logo SEQyC" class="logo"></a>
         </div>
         <div class="right-content">
             <header>
                 <h1>Sociedad Española de Quimiometría y Cualimetría</h1>
             </header>
+            <!-- Menú principal: igual en todas las páginas; class="active" marca la página actual -->
             <nav style="display: flex; justify-content: center; align-items: center; position: relative;">
- 		       <a href="index.html">Inicio</a>
- 		       <a href="eventos.html">Eventos</a>
- 		       <a href="quienes.html">Quienes somos</a>
- 		       <a href="recursos.html" class="active">Recursos</a>
-		       <a href="inscripcion.html">Inscripción y contacto</a>
-			   <a href="workshop.html">JIQ 2026 </a>
-  		      <a href="recursos.html">
-		        <img src="spain.png" alt="Español" style="width: 20px; height: 20px;">
-			    </a>
-			    <a href="recursos_en.html">
-		        <img src="uk.png" alt="English" style="width: 20px; height: 20px;">
-		     </a>
-	    </nav>
+                <a href="index.html">Inicio</a>
+                <a href="eventos.html">Eventos</a>
+                <a href="empleo.html">Empleo</a>
+                <a href="quienes.html">Quiénes somos</a>
+                <a href="recursos.html" class="active">Recursos</a>
+                <a href="inscripcion.html">Inscripción y contacto</a>
+                <a href="workshop.html">JIQ 2028</a>
+                <a href="recursos.html"><img src="imagenes/iconos/spain.png" alt="Español" style="width: 20px; height: 20px;"></a>
+                <a href="recursos_en.html"><img src="imagenes/iconos/uk.png" alt="English" style="width: 20px; height: 20px;"></a>
+            </nav>
         </div>
     </div>
 
-	<nav style="display: flex; justify-content: center; align-items: center; position: relative;">
-		<a href="#Logos">Logos y Libro de estilo SEQyC</a>
-		<a href="#Seminarios">Seminarios y material didáctico</a>
-		<a href="#Toolbox">Toolbox y código</a>
-		<a href="#Conjuntos">Conjuntos de datos</a>
-	</nav>
+    <!-- Submenú de la página -->
+    <nav class="subnav">
+        <a href="#Logos">Logos y Libro de estilo</a>
+        <a href="#Seminarios">Seminarios y material didáctico</a>
+        <a href="#Toolbox">Toolbox y código</a>
+        <a href="#Conjuntos">Conjuntos de datos</a>
+    </nav>
 
     <section><p></p></section>
-    <section id="Logos">
-        <h2>Logos y Libro de estilo SEQyC</h2>
-    	<ul>
-              <li><a href="https://raw.githubusercontent.com/SEQyC/seqyc/main/PDF/Libro%20de%20estilo.pdf" target="_blank"><strong>Libro de Estilo</strong> </a></li>
-        </ul>
-	<img style="height: 100px;" src="sello.png" alt="Sello SEQyC">
-	<img style="height: 100px;" src="logo.png" alt="Sello SEQyC">
-    </section>
-
-	<section><p></p></section>
-    <section id="Seminarios">
-	<div class="form">
+    <section class="bloque">
+        <p class="intro">Selección de recursos para la comunidad quimiométrica: identidad visual de la SEQyC,
+        material didáctico, software y conjuntos de datos. ¿Conoces un recurso que debería estar aquí?</p>
+        <div class="form">
             <a href="https://forms.office.com/e/z4fRVLQBF4" target="_blank">Publicar recurso</a>
-    	</div>
+        </div>
+    </section>
+
+    <!-- ============================================================
+         LOGOS Y LIBRO DE ESTILO
+         ============================================================ -->
+    <section id="Logos" class="bloque">
+        <h2>Logos y Libro de estilo SEQyC</h2>
+        <ul class="resource-list">
+            <li><a href="documentos/sociedad/libro-de-estilo-SEQyC.pdf" target="_blank"><strong>Libro de estilo</strong></a> <span class="tag">PDF</span></li>
+        </ul>
+        <div class="logo-row">
+            <figure>
+                <img src="imagenes/logos/logo.png" alt="Logo SEQyC">
+                <a class="doc-link" href="imagenes/logos/logo.png" download="Logo SEQyC.png">Descargar logo (PNG)</a>
+            </figure>
+            <figure>
+                <img src="imagenes/logos/sello.png" alt="Sello SEQyC">
+                <a class="doc-link" href="imagenes/logos/sello.png" download="Sello SEQyC.png">Descargar sello (PNG)</a>
+            </figure>
+        </div>
+    </section>
+
+    <!-- ============================================================
+         SEMINARIOS Y MATERIAL DIDÁCTICO: una línea <li> por recurso
+         ============================================================ -->
+    <section id="Seminarios" class="bloque">
         <h2>Seminarios y material didáctico</h2>
-	<ul>
-        <li><a href="https://www.youtube.com/playlist?list=PLLh47llTLByX3y8VZGH7ajq9M5jPaxFlt&themeRefresh=1" target="_blank"><strong>Chemometrically Speaking</strong> </a></li>
-    </ul>
-	<ul>
-        <li><a href="https://www.youtube.com/@QualityAndTechnology" target="_blank"><strong>Chemometrics in Copenhagen</strong> </a></li>
-    </ul>
-	<ul>
-        <li><a href="https://www.youtube.com/@cat-chemometricagiletool" target="_blank"><strong>CAT - Chemometrics Agile Tool</strong> </a></li>
-    </ul>
-	<ul>
-        <li><a href="https://www.youtube.com/c/joshstarmer" target="_blank"><strong>StatQuest with Josh Starmer</strong> </a></li>
-    </ul>
+        <ul class="resource-list">
+            <li><a href="https://www.youtube.com/playlist?list=PLLh47llTLByX3y8VZGH7ajq9M5jPaxFlt&amp;themeRefresh=1" target="_blank"><strong>Chemometrically Speaking</strong></a> <span class="tag">YouTube</span></li>
+            <li><a href="https://www.youtube.com/@QualityAndTechnology" target="_blank"><strong>Chemometrics in Copenhagen</strong></a> <span class="tag">YouTube</span></li>
+            <li><a href="https://www.youtube.com/@cat-chemometricagiletool" target="_blank"><strong>CAT - Chemometrics Agile Tool</strong></a> <span class="tag">YouTube</span></li>
+            <li><a href="https://www.youtube.com/c/joshstarmer" target="_blank"><strong>StatQuest with Josh Starmer</strong></a> <span class="tag">YouTube</span></li>
+        </ul>
     </section>
 
-    <section id="Toolbox">
+    <!-- ============================================================
+         TOOLBOX Y CÓDIGO: una tarjeta <li> por herramienta
+         (nombre con enlace + etiqueta de lenguaje + descripción)
+         ============================================================ -->
+    <section id="Toolbox" class="bloque">
         <h2>Toolbox y código</h2>
-		
-		<p>
-Esta sección recopila diferentes <strong>toolboxes y entornos de software</strong> utilizados en quimiometría y análisis multivariante.
+        <p class="intro">Toolboxes y entornos de software utilizados en quimiometría y análisis multivariante.</p>
 
-</p>
-<ul>
-    <li>
-        <a href="https://mcrals.wordpress.com/2014/11/01/mcr-als-gui-2-0/" target="_blank">
-            <strong>MCR-ALS GUI 2.0</strong>
-        </a><br>
-        Interfaz gráfica para la aplicación de Multivariate Curve Resolution–Alternating Least Squares (MCR-ALS) en MATLAB,, 
-        ampliamente utilizada para la resolución de mezclas químicas y la interpretación de perfiles espectrales y de concentración.
-    </li>
-</ul>
-<ul>
-    <li>
-        <a href="https://github.com/josecamachop/MEDA-Toolbox" target="_blank">
-            <strong>Multivariate Exploratory Data Analysis (MEDA) Toolbox</strong>
-        </a><br>
-        Toolbox orientado al análisis exploratorio de datos multivariantes en MATLAB,, con énfasis en la interpretación de modelos 
-        (PCA, ASCA) y la identificación de relaciones entre variables.
-    </li>
-</ul>
-<ul>
-    <li>
-        <a href="https://www.hypertools.org/" target="_blank">
-            <strong>HYPERTOOLS v3</strong>
-        </a><br>
-        Conjunto de herramientas para el análisis y visualización de datos hiperespectrales en MATLAB, 
-        facilitando el preprocesado, la reducción de dimensionalidad, la interpretación de imágenes espectrales complejas y la construcion de modelos multivariantes.
-    </li>
-</ul>
-<ul>
-    <li>
-        <a href="https://www.ufla.br/chemoface/" target="_blank">
-            <strong>Chemoface</strong>
-        </a><br>
-        Plataforma integrada y simplificada para análisis quimiométrico que combina preprocesado, análisis multivariante 
-        y visualización, especialmente pensada para datos químicos y espectroscópicos.
-    </li>
-</ul>
-<ul>
-    <li>
-        <a href="https://www.gruppochemiometria.it/index.php/software/19-download-the-r-based-chemometric-software" target="_blank">
-            <strong>CAT Chemometrics Agile Tool</strong>
-        </a><br>
-        Software basado en R, para análisis quimiométrico que combina herramientas para DOE, preprocesado, análisis multivariante 
-        y visualización. 
-    </li>
-</ul>
-<ul>
-    <li>
-        <a href="https://joss.theoj.org/papers/10.21105/joss.06802" target="_blank">
-            <strong>Chemotools</strong>
-        </a><br>
-		Biblioteca versátil en Python, orientada a entornos de producción, que proporciona una plataforma unificada para el desarrollo de modelos quimiométricos. 
-		Integra metodologías de preprocesado espectral con la API de scikit-learn y el ecosistema de aprendizaje automático de Python, 
-		con el objetivo de estandarizar y simplificar la creación e implementación de modelos quimiométricos y de machine learning robustos para datos espectrales.
-    </li>
-</ul>
-<ul>
-    <li>
-        <a href="https://lovelacesquare.org/about-us" target="_blank">
-            <strong>Lovelace's Square</strong>
-        </a><br>
-		Repositorio de código y datos sin fines de lucro, desarrollado por y para la comunidad quimiométrica.
-    </li>
-</ul>
-
+        <ul class="resource-grid">
+            <li>
+                <a href="https://mcrals.wordpress.com/2014/11/01/mcr-als-gui-2-0/" target="_blank"><strong>MCR-ALS GUI 2.0</strong></a>
+                <span class="tag">MATLAB</span>
+                <p>Interfaz gráfica para aplicar Multivariate Curve Resolution–Alternating Least Squares (MCR-ALS) en MATLAB,
+                ampliamente utilizada para la resolución de mezclas químicas y la interpretación de perfiles espectrales y de concentración.</p>
+            </li>
+            <li>
+                <a href="https://github.com/josecamachop/MEDA-Toolbox" target="_blank"><strong>Multivariate Exploratory Data Analysis (MEDA) Toolbox</strong></a>
+                <span class="tag">MATLAB</span>
+                <p>Toolbox orientado al análisis exploratorio de datos multivariantes en MATLAB, con énfasis en la interpretación de modelos
+                (PCA, ASCA) y la identificación de relaciones entre variables.</p>
+            </li>
+            <li>
+                <a href="https://www.hypertools.org/" target="_blank"><strong>HYPER-Tools 3.0</strong></a>
+                <span class="tag">MATLAB</span>
+                <p>Interfaz gráfica (GUI) para el análisis de imágenes multiespectrales e hiperespectrales en MATLAB: preprocesado espectral
+                y espacial, exploración de datos (PCA, clustering, unmixing), aprendizaje automático (PLS, SVM, KNN, entre otros),
+                atributos espaciales, creación de librerías espectrales y análisis de varias imágenes a la vez.</p>
+                <p class="ref">Referencia: N. Mobaraki, J.M. Amigo, <em>Chemometr. Intell. Lab. Syst.</em> 172 (2018) 174–187.
+                <a href="https://doi.org/10.1016/j.chemolab.2017.11.003" target="_blank">doi:10.1016/j.chemolab.2017.11.003</a></p>
+            </li>
+            <li>
+                <a href="https://www.ufla.br/chemoface/" target="_blank"><strong>Chemoface</strong></a>
+                <p>Plataforma integrada y simplificada para análisis quimiométrico que combina preprocesado, análisis multivariante
+                y visualización, especialmente pensada para datos químicos y espectroscópicos.</p>
+            </li>
+            <li>
+                <a href="https://www.gruppochemiometria.it/index.php/software/19-download-the-r-based-chemometric-software" target="_blank"><strong>CAT – Chemometrics Agile Tool</strong></a>
+                <span class="tag">R</span>
+                <p>Software basado en R para análisis quimiométrico que combina herramientas para diseño de experimentos (DoE),
+                preprocesado, análisis multivariante y visualización.</p>
+            </li>
+            <li>
+                <a href="https://joss.theoj.org/papers/10.21105/joss.06802" target="_blank"><strong>Chemotools</strong></a>
+                <span class="tag">Python</span>
+                <p>Biblioteca versátil en Python, orientada a entornos de producción, que proporciona una plataforma unificada para el desarrollo
+                de modelos quimiométricos. Integra el preprocesado espectral con la API de scikit-learn y el ecosistema de aprendizaje automático
+                de Python, para estandarizar y simplificar la creación e implementación de modelos robustos para datos espectrales.</p>
+            </li>
+            <li>
+                <a href="https://lovelacesquare.org/about-us" target="_blank"><strong>Lovelace’s Square</strong></a>
+                <span class="tag">Código y datos</span>
+                <p>Repositorio de código y datos sin fines de lucro, desarrollado por y para la comunidad quimiométrica.</p>
+            </li>
+        </ul>
     </section>
 
-    <section id="Conjuntos">
+    <!-- ============================================================
+         CONJUNTOS DE DATOS: una línea <li> por recurso
+         ============================================================ -->
+    <section id="Conjuntos" class="bloque">
         <h2>Conjuntos de datos</h2>
-	<ul>
-    <li>
-        <a href="https://www.ehu.eus/ccwintco/index.php/Hyperspectral_Remote_Sensing_Scenes" target="_blank">
-            <strong>Hyperspectral Remote Sensing Scenes</strong>
-    </li>
-	</ul>
-	<ul>
-    <li>
-        <a href="https://github.com/ChemoSensURV?tab=repositories" target="_blank">
-            <strong>Conjuntos de datos y código - Grupo ChemoSens URV</strong>
-    </li>
-	</ul>
-	<ul>
-    <li>
-        <a href="https://gruppochemiometria.it/index.php/dataset" target="_blank">
-            <strong>Datasets - Italian chemometrics group</strong>
-    </li>
-	</ul>
-	<ul>
-    <li>
-        <a href="https://ucphchemometrics.com/datasets/" target="_blank">
-            <strong>Chemometrics Group of University of Copenhagen</strong>
-    </li>
-	</ul>
+        <ul class="resource-list">
+            <li><a href="https://www.ehu.eus/ccwintco/index.php/Hyperspectral_Remote_Sensing_Scenes" target="_blank"><strong>Hyperspectral Remote Sensing Scenes</strong></a></li>
+            <li><a href="https://github.com/ChemoSensURV?tab=repositories" target="_blank"><strong>Conjuntos de datos y código – Grupo ChemoSens (URV)</strong></a> <span class="tag">GitHub</span></li>
+            <li><a href="https://gruppochemiometria.it/index.php/dataset" target="_blank"><strong>Datasets – Italian Chemometrics Group</strong></a></li>
+            <li><a href="https://ucphchemometrics.com/datasets/" target="_blank"><strong>Datasets – Chemometrics Group, University of Copenhagen</strong></a></li>
+        </ul>
     </section>
 
 <div id="footer-placeholder"></div>
@@ -195,14 +174,3 @@ Esta sección recopila diferentes <strong>toolboxes y entornos de software</stro
 
 </body>
 </html>
-
-
-
-
-
-
-
-
-
-
-

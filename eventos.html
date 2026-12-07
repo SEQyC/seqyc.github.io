@@ -15,195 +15,164 @@
     <!-- Open Graph Meta Tags -->
     <meta property="og:title" content="Sociedad Española de Quimiometría y Cualimetría">
     <meta property="og:description" content="Promoting chemometrics and quality metrics research in Spain.">
-    <meta property="og:url" content="https://seqyc.github.io/seqyc">
-    <meta property="og:image" content="https://seqyc.github.io/seqyc/logo.png">
+    <meta property="og:url" content="https://seqyc.github.io/">
+    <meta property="og:image" content="https://seqyc.github.io/imagenes/logos/logo.png">
     <meta property="og:type" content="website">
-    <link rel="stylesheet" href="styles.css"> <!-- Link to the external CSS file -->
+    <link rel="stylesheet" href="styles.css?v=20261207"> <!-- Al cambiar styles.css, cambia el número de v= para que los navegadores lo descarguen de nuevo -->
 </head>
 <body>
     <div class="top-container">
         <div class="left-box">
-            <img src="logo.png" alt="Logo" class="logo">
+            <a href="index.html"><img src="imagenes/logos/logo.png" alt="Logo SEQyC" class="logo"></a>
         </div>
         <div class="right-content">
             <header>
                 <h1>Sociedad Española de Quimiometría y Cualimetría</h1>
             </header>
+            <!-- Menú principal: igual en todas las páginas; class="active" marca la página actual -->
             <nav style="display: flex; justify-content: center; align-items: center; position: relative;">
- 		       <a href="index.html">Inicio</a>
- 		       <a href="eventos.html" class="active">Eventos</a>
- 		       <a href="quienes.html">Quienes somos</a>
- 		       <a href="recursos.html">Recursos</a>
-		       <a href="inscripcion.html">Inscripción y contacto</a>
-			  <a href="workshop.html">JIQ 2026 </a>
-  		      <a href="eventos.html">
-		        <img src="spain.png" alt="Español" style="width: 20px; height: 20px;">
-			    </a>
-			    <a href="eventos_en.html">
-		        <img src="uk.png" alt="English" style="width: 20px; height: 20px;">
-		     </a>
-	    </nav>
+                <a href="index.html">Inicio</a>
+                <a href="eventos.html" class="active">Eventos</a>
+                <a href="empleo.html">Empleo</a>
+                <a href="quienes.html">Quiénes somos</a>
+                <a href="recursos.html">Recursos</a>
+                <a href="inscripcion.html">Inscripción y contacto</a>
+                <a href="workshop.html">JIQ 2028</a>
+                <a href="eventos.html"><img src="imagenes/iconos/spain.png" alt="Español" style="width: 20px; height: 20px;"></a>
+                <a href="eventos_en.html"><img src="imagenes/iconos/uk.png" alt="English" style="width: 20px; height: 20px;"></a>
+            </nav>
         </div>
     </div>
 
+    <!-- Submenú de la página -->
+    <nav class="subnav">
+        <a href="#proximos">Próximos eventos</a>
+        <a href="#boletines">Boletines</a>
+        <a href="#noticias">Noticias anteriores</a>
+        <a href="#pasados">Eventos pasados</a>
+    </nav>
+
     <section><p></p></section>
-	<section id="Noticias news">
-		<section>
-    	<div class="form">
+    <section class="bloque">
+        <div class="form">
             <a href="https://forms.office.com/e/NH715nU0cp" target="_blank">Publicar evento o noticia</a>
-    	</div>
+        </div>
+    </section>
 
-		 <h2>Boletines informativos</h2>
-    <ul>
-        <!-- Boletín IV -->
-        <li class="group">
-            <div class="group-header">
-                <strong>Boletín de noticias septiembre 2026</strong>
-				<span class="toggle-icon">+</span>
-            </div>
-            <div class="group-content">
-		<ul>
-				  <div class="form">
-    <p><a href="Boletín de la SEQyC (IV - septiembre 2026).pdf" class="btn" download> Descarga boletín IV </a></p>
-  </div>
-	   </ul>
-		</div>
-        </li>
-
-        <!-- News 1 -->
-        <li class="group">
-            <div class="group-header">
-                <strong>Boletín de noticias febrero 2026</strong>
-				<span class="toggle-icon">+</span>
-            </div>
-            <div class="group-content">
-		<ul>
-				  <div class="form">
-    <p><a href="Boletín de la SEQyC (III - febrero 2026).pdf" class="btn" download> Descarga boletín III </a></p>
-  </div>
-	   </ul> 
-		</div>
-        </li>
-
-				        <!-- News 2 -->
-        <li class="group">
-            <div class="group-header">
-                <strong>Boletín de noticias noviembre 2025</strong>
-				<span class="toggle-icon">+</span>
-            </div>
-            <div class="group-content">
-		<ul>
-				  <div class="form">
-    <p><a href="Boletín de la SEQyC (II - noviembre 2025).pdf" class="btn" download> Descarga boletín II </a></p>
-  </div>
-		</ul> 
-		</div>
-        </li>
-
-				        <!-- News 3 -->
-        <li class="group">
-            <div class="group-header">
-                <strong>Boletín de noticias marzo 2025</strong>
-		<span class="toggle-icon">+</span>
-            </div>
-            <div class="group-content">
-		<ul>
-				  <div class="form">
-    <p><a href="Boletín de la SEQyC (I - marzo 2025).pdf" class="btn" download> Descarga boletín I </a></p>
-  </div>
-		</ul> 
-		</div>
-        </li>
-</section>
-				
-
-
-       <h2>Noticias anteriores</h2>
-    <ul>
-        <!-- News 1 -->
-        <li class="group">
-            <div class="group-header">
-                <strong>CONVOCATÒRIA DE PERSONAL INVESTIGADOR PREDOCTORAL EN FORMACIÓ (URV-FPI)</strong>
-                <span class="toggle-icon">+</span>
-            </div>
-            <div class="group-content">
-		<ul>
-			        <li><em>PROYECTO:</em> <strong>Mejora del seguimiento agrícola ante el cambio climático: Integración de técnicas espectroscópicas con aprendizaje automático para el control de la producción de aceituna y uva" (Ref. PID2024-156237OB-C31)</strong></li>
-            <li><em>Universidad:</em> Rovira i Virgili</li>
-		    <li><em>Centro/Dpto:</em> Facultad de Enología/Dpto. de Química Analítica i Química Orgánica</li>
-            <li><em>DURACIÓN:</em>  4 años (inicio entre 1 de enero y 1 de junio de 2026) </li>
-		    <li><em>Info: </em>  
-			<br>Contactar con Ricard Boqué (ricad.boque@urv.cat) o Montserrat Mestres (montserrat.mestres@urv.cat) </li>
-            </ul> 
-			</div>
-        </li>
-
-        <!-- News 2 -->
-        <li class="group">
-            <div class="group-header">
-                <strong>Mensaje de Raffaelle Vitale, miembro del comité organizador de CCM 2025</strong>
-                <span class="toggle-icon">+</span>
-            </div>
-            <div class="group-content">
-                <ul>
-                        <br> <p> Dear Colleagues, Friends and Fellow Chemometricians,</p>
-<p>On behalf of the Organising Committee, I am pleased to announce that the 12th edition of the Colloquium Chemiometricum Mediterraneum (CCM2025) will take place on the island of Porquerolles (France) between September 9th and 12th 2025.</p>
-The origin of the Colloquium Chemiometricum Mediterraneum (CCM) traces back to 1986 when, during an international conference, several French, Spanish and Italian researchers, each one speaking their own mother tongue, managed to share their own experience in the fields of chemometrics and multivariate data analysis. This was the seed from which the CCM sprang together with one of its main characteristics: the official languages of the conference are all Romance or Neo-Latin languages as well as English.</p>
-<p>CCM constitutes a unique scientific forum where new advances in chemometrics are presented and discussed, and where French, Spanish, Portuguese and Italian chemometricians can express themselves in their own languages exchanging knowledge on cutting-edge developments. All over the last four decades, CCM has vastly promoted international collaborations and provided international exposure especially to students and young researchers.
-CCM2025 will welcome contributions on - among others - topics like:</p>
-<p> · algorithm development;</p>
-<p> · calibration;</p>
-<p> · Design of Experiments (DoE) and system optimisation;</p>
-<p> · image analysis and hyperspectral imaging;</p>
-<p> · multivariate analysis of variance;</p>
-<p> · multivariate curve resolution;</p>
-<p> · multiway and multiset data analysis;</p>
-<p> · pattern recognition;</p>
-<p> · Process Analytical Technology (PAT) and process data analysis;</p>
-<p> · qualimetrics and chemical metrology;</p>
-<p> · Quantitative Structure-Activity Relationships (QSAR) and Quantitative Structure-Property Relationships.
-<p>Please visit our website (https://ccm2025.sciencesconf.org ) for further information and do not hesitate to contact us at ccm2025france@gmail.com should you require specific help and assistance. Registration is now open, and abstracts can already be submitted. Proposals for sponsorship would also be warmly appreciated. Last but not least, given the space restrictions islands like Porquerolles usually impose, we may be obliged to accommodate no more than (approximately) 130 participants. 
-We hope to see many of you in Porquerolles next September.</p>
-<p>Best regards,</p>
-<p>Raffaele Vitale</p>
-					 </ul>
-					 </div>
-                    </li>
-		 </section>
-
-<section><p></p></section>
-    <section>
-        <h2>Congresos y Encuentros</h2>
+    <!-- ============================================================
+         PRÓXIMOS EVENTOS (orden cronológico).
+         Cuando un evento pase, moverlo a "Eventos pasados".
+         ============================================================ -->
+    <section id="proximos" class="bloque">
+        <h2>Próximos eventos</h2>
         <ul>
-            <li><strong>2015</strong> VI Workshop en Quimiometría - Universitat Politècnica de València (València) - 
-		<a href="https://raw.githubusercontent.com/SEQyC/seqyc/main/PDF/2015_Valencia.pdf" target="_blank">Libro de resúmenes</a></li>
-            <li><strong>2013</strong> V Workshop en Quimiometría - Universidad de Extremadura (Badajoz) - 
-		<a href="https://raw.githubusercontent.com/SEQyC/seqyc/main/PDF/2013_Badajoz.pdf" target="_blank">Libro de resúmenes</a></li>
-            <li><strong>2010</strong> IV Workshop en Quimiometría - Universidad de A Coruña (A Coruña) - 
-		<a href="https://raw.githubusercontent.com/SEQyC/seqyc/main/PDF/2010_A_Coruna.pdf" target="_blank">Libro de resúmenes</a></li>
-            <li><strong>2008</strong> III Workshop en Quimiometría - Universidad de Burgos (Burgos) - 
-		<a href="https://raw.githubusercontent.com/SEQyC/seqyc/main/PDF/2008_Burgos.pdf" target="_blank">Libro de resúmenes</a></li>
-            <li><strong>2006</strong> Encuentro de Jóvenes Investigadores en Quimiometría - Universitat Rovira i Virgili (Tarragona) - 
-		<a href="https://raw.githubusercontent.com/SEQyC/seqyc/main/PDF/2006_Tarragona.pdf" target="_blank">Libro de resúmenes</a></li>
+            <li><strong>28 jun – 2 jul 2027</strong> XIII Colloquium Chemometricum Mediterraneum (CCM 2027) - Bilbao</li>
+            <li><strong>5 – 9 sep 2027</strong> EuroAnalysis 2027 - Dubrovnik (Croacia)
+                <a class="doc-link" href="https://euroanalysis2027.hkd.hr/" target="_blank">Web del congreso</a></li>
+            <li><strong>29 nov – 3 dic 2027</strong> 23rd International Conference on Near Infrared Spectroscopy (NIR2027) - Nagoya (Japón)
+                <a class="doc-link" href="https://jcnirs.org/NIR2027/" target="_blank">Web del congreso</a></li>
+            <li><strong>2028</strong> VIII Workshop de Jóvenes Investigador@s en Quimiometría (JIQ 2028) - Granada
+                <a class="doc-link" href="workshop.html">Más información</a></li>
         </ul>
     </section>
 
-	<section><p></p></section>
-    <section>
-        <h2>Cursos y Seminarios</h2>
+    <!-- ============================================================
+         BOLETINES. Para añadir uno: subir el PDF a documentos/boletines/
+         (nombre AAAA-MM_boletin-N.pdf) y copiar una línea <li> arriba del todo.
+         download="..." es el nombre con el que se guarda al descargarlo.
+         ============================================================ -->
+    <section id="boletines" class="bloque">
+        <h2>Boletines informativos</h2>
         <ul>
-            <li><strong> / /25 -  / /25</strong> Espectroscopía de Infrarrojo Cercano (NIRS). Aplicaciones en el control de calidad y trazabilidad de productos y procesos - 
-		<a href="https://www.uco.es/investigacion/portal/espectroscopia-nir-mir#unidad" target="_blank">Universidad de Córdoba</a></li>
-            <li><strong> / /25 -  / /25</strong> Cursos de postgrado sobre Quimiometría, Cualimetría y Química Analítica - 
-		<a href="https://www.ubu.es/quimiometria-y-cualimetria-qc" target="_blank">Universidad de Burgos</a></li>
-            <li><strong> / /25 -  / /25</strong> Cursos de la Escuela de Cualimetría - 
-		<a href="https://quimicaanalitica.ugr.es/" target="_blank">Universidad de Granada</a></li>
-            <li><strong> / /25 -  / /25</strong> Erasmus Mundus Master in Quality in Analytical Laboratories - 
-		<a href="https://web.ub.edu/en/web/estudis/w/masteruniversitari-M1209" target="_blank">Universitat de Barcelona</a></li>
+            <li><strong>Boletín IV</strong> · septiembre 2026
+                <a class="doc-link" href="documentos/boletines/2026-09_boletin-IV.pdf" download="Boletín de la SEQyC (IV - septiembre 2026).pdf">Descargar PDF</a></li>
+            <li><strong>Boletín III</strong> · febrero 2026
+                <a class="doc-link" href="documentos/boletines/2026-02_boletin-III.pdf" download="Boletín de la SEQyC (III - febrero 2026).pdf">Descargar PDF</a></li>
+            <li><strong>Boletín II</strong> · noviembre 2025
+                <a class="doc-link" href="documentos/boletines/2025-11_boletin-II.pdf" download="Boletín de la SEQyC (II - noviembre 2025).pdf">Descargar PDF</a></li>
+            <li><strong>Boletín I</strong> · marzo 2025
+                <a class="doc-link" href="documentos/boletines/2025-03_boletin-I.pdf" download="Boletín de la SEQyC (I - marzo 2025).pdf">Descargar PDF</a></li>
+        </ul>
+    </section>
+
+    <!-- ============================================================
+         NOTICIAS ANTERIORES (desplegables). Las ofertas de empleo
+         van ahora en empleo.html
+         ============================================================ -->
+    <section id="noticias" class="bloque">
+        <h2>Noticias anteriores</h2>
+        <ul>
+            <li class="group">
+                <div class="group-header">
+                    <strong>Mensaje de Raffaele Vitale, miembro del comité organizador de CCM 2025</strong>
+                    <span class="toggle-icon">+</span>
+                </div>
+                <div class="group-content">
+                    <p>Dear Colleagues, Friends and Fellow Chemometricians,</p>
+                    <p>On behalf of the Organising Committee, I am pleased to announce that the 12th edition of the Colloquium Chemiometricum Mediterraneum (CCM2025) will take place on the island of Porquerolles (France) between September 9th and 12th 2025.</p>
+                    <p>The origin of the Colloquium Chemiometricum Mediterraneum (CCM) traces back to 1986 when, during an international conference, several French, Spanish and Italian researchers, each one speaking their own mother tongue, managed to share their own experience in the fields of chemometrics and multivariate data analysis. This was the seed from which the CCM sprang together with one of its main characteristics: the official languages of the conference are all Romance or Neo-Latin languages as well as English.</p>
+                    <p>CCM constitutes a unique scientific forum where new advances in chemometrics are presented and discussed, and where French, Spanish, Portuguese and Italian chemometricians can express themselves in their own languages exchanging knowledge on cutting-edge developments. All over the last four decades, CCM has vastly promoted international collaborations and provided international exposure especially to students and young researchers.
+                    CCM2025 will welcome contributions on - among others - topics like:</p>
+                    <p> · algorithm development;</p>
+                    <p> · calibration;</p>
+                    <p> · Design of Experiments (DoE) and system optimisation;</p>
+                    <p> · image analysis and hyperspectral imaging;</p>
+                    <p> · multivariate analysis of variance;</p>
+                    <p> · multivariate curve resolution;</p>
+                    <p> · multiway and multiset data analysis;</p>
+                    <p> · pattern recognition;</p>
+                    <p> · Process Analytical Technology (PAT) and process data analysis;</p>
+                    <p> · qualimetrics and chemical metrology;</p>
+                    <p> · Quantitative Structure-Activity Relationships (QSAR) and Quantitative Structure-Property Relationships.</p>
+                    <p>Please visit our website (<a href="https://ccm2025.sciencesconf.org" target="_blank">https://ccm2025.sciencesconf.org</a>) for further information and do not hesitate to contact us at ccm2025france@gmail.com should you require specific help and assistance. Registration is now open, and abstracts can already be submitted. Proposals for sponsorship would also be warmly appreciated. Last but not least, given the space restrictions islands like Porquerolles usually impose, we may be obliged to accommodate no more than (approximately) 130 participants.
+                    We hope to see many of you in Porquerolles next September.</p>
+                    <p>Best regards,</p>
+                    <p>Raffaele Vitale</p>
+                </div>
+            </li>
+        </ul>
+    </section>
+
+    <!-- ============================================================
+         EVENTOS PASADOS (del más reciente al más antiguo).
+         Si no se conoce la fecha exacta, se indica solo el año.
+         ============================================================ -->
+    <section id="pasados" class="bloque">
+        <h2>Eventos pasados</h2>
+
+        <h3 class="subtitulo">Congresos y encuentros</h3>
+        <ul>
+            <li id="jiq-2026"><strong>2026</strong> VII Workshop de Jóvenes Investigador@s en Quimiometría (JIQ 2026) - Facultad de Ciencia y Tecnología, UPV/EHU (Leioa), 22 y 23 de enero de 2026 -
+                <a class="doc-link" href="documentos/workshops/2026_Leioa_libro-resumenes-y-programa.pdf" target="_blank">Libro de resúmenes y programa</a>
+                <a class="doc-link" href="documentos/workshops/2026_Leioa_flyer_es.pdf" target="_blank">Flyer</a>
+                <a class="doc-link" href="https://www.sciencedirect.com/special-issue/328695/rising-voices-in-spanish-chemometrics-contributions-from-the-vii-workshop-of-young-researchers-in-chemometrics" target="_blank">Special Issue «Rising Voices in Spanish Chemometrics»</a></li>
+            <li><strong>2015</strong> VI Workshop en Quimiometría - Universitat Politècnica de València (València) -
+                <a class="doc-link" href="documentos/workshops/2015_Valencia.pdf" target="_blank">Libro de resúmenes</a></li>
+            <li><strong>2013</strong> V Workshop en Quimiometría - Universidad de Extremadura (Badajoz) -
+                <a class="doc-link" href="documentos/workshops/2013_Badajoz.pdf" target="_blank">Libro de resúmenes</a></li>
+            <li><strong>2010</strong> IV Workshop en Quimiometría - Universidad de A Coruña (A Coruña) -
+                <a class="doc-link" href="documentos/workshops/2010_A_Coruna.pdf" target="_blank">Libro de resúmenes</a></li>
+            <li><strong>2008</strong> III Workshop en Quimiometría - Universidad de Burgos (Burgos) -
+                <a class="doc-link" href="documentos/workshops/2008_Burgos.pdf" target="_blank">Libro de resúmenes</a></li>
+            <li><strong>2006</strong> Encuentro de Jóvenes Investigadores en Quimiometría - Universitat Rovira i Virgili (Tarragona) -
+                <a class="doc-link" href="documentos/workshops/2006_Tarragona.pdf" target="_blank">Libro de resúmenes</a></li>
+        </ul>
+
+        <h3 class="subtitulo">Cursos y seminarios</h3>
+        <ul>
+            <li><strong>2025</strong> Espectroscopía de Infrarrojo Cercano (NIRS). Aplicaciones en el control de calidad y trazabilidad de productos y procesos -
+                <a href="https://www.uco.es/investigacion/portal/espectroscopia-nir-mir#unidad" target="_blank">Universidad de Córdoba</a></li>
+            <li><strong>2025</strong> Cursos de postgrado sobre Quimiometría, Cualimetría y Química Analítica -
+                <a href="https://www.ubu.es/quimiometria-y-cualimetria-qc" target="_blank">Universidad de Burgos</a></li>
+            <li><strong>2025</strong> Cursos de la Escuela de Cualimetría -
+                <a href="https://quimicaanalitica.ugr.es/" target="_blank">Universidad de Granada</a></li>
+            <li><strong>2025</strong> Erasmus Mundus Master in Quality in Analytical Laboratories -
+                <a href="https://web.ub.edu/en/web/estudis/w/masteruniversitari-M1209" target="_blank">Universitat de Barcelona</a></li>
         </ul>
     </section>
 
 <script>
+/* Desplegables de "Noticias anteriores" */
 document.addEventListener("DOMContentLoaded", function () {
     document.querySelectorAll(".group-header").forEach(header => {
         header.addEventListener("click", function () {
@@ -216,7 +185,6 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 });
 </script>
-</section>
 
 <section><p></p></section>
 
@@ -231,11 +199,3 @@ document.addEventListener("DOMContentLoaded", function () {
 
 </body>
 </html>
-
-
-
-
-
-
-
-
